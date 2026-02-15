@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Snake Online</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>🐍 Neon Snake Online</h1>
+        <p>WASD / 方向键控制，自动联机，多人同场竞技。</p>
+      </header>
+
+      <section class="panel">
+        <label>
+          昵称
+          <input id="nameInput" maxlength="16" placeholder="输入你的名字" />
+        </label>
+        <div class="hint">按 Enter 保存昵称</div>
+      </section>
+
+      <section class="board-shell">
+        <canvas id="game" width="640" height="640"></canvas>
+        <aside id="leaderboard"></aside>
+      </section>
+    </div>
+
+    <script src="./client.js"></script>
+  </body>
+</html>

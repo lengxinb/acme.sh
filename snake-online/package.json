@@ -1,0 +1,9 @@
+{
+  "name": "snake-online",
+  "version": "1.0.0",
+  "description": "精美可联机贪吃蛇",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
