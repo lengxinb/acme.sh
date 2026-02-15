@@ -1,0 +1,103 @@
+:root {
+  color-scheme: dark;
+  --bg: radial-gradient(circle at 20% 20%, #2f1b4f, #0a0b1a 45%, #05050b);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: #e8ebff;
+  display: grid;
+  place-items: center;
+}
+
+.wrap {
+  width: min(1100px, 96vw);
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 0.03em;
+}
+
+header p {
+  margin-top: 8px;
+  color: #b9c0ff;
+}
+
+.panel {
+  margin: 16px 0;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+}
+
+input {
+  margin-left: 8px;
+  background: #121530;
+  color: #fff;
+  border: 1px solid #3b4cca;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #97a0f8;
+}
+
+.board-shell {
+  display: grid;
+  grid-template-columns: auto 240px;
+  gap: 16px;
+  align-items: start;
+}
+
+#game {
+  width: min(75vw, 640px);
+  height: min(75vw, 640px);
+  border-radius: 16px;
+  border: 1px solid rgba(132, 148, 255, 0.45);
+  box-shadow: 0 0 30px rgba(80, 120, 255, 0.25), inset 0 0 30px rgba(103, 79, 255, 0.2);
+  background: linear-gradient(160deg, #0a0e27, #101637);
+}
+
+#leaderboard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 240px;
+}
+
+#leaderboard h3 {
+  margin: 0 0 8px;
+}
+
+#leaderboard ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+#leaderboard li {
+  margin: 6px 0;
+}
+
+.dead {
+  opacity: 0.65;
+}
+
+@media (max-width: 900px) {
+  .board-shell {
+    grid-template-columns: 1fr;
+  }
+}
